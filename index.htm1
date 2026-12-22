@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIPEAK MOUNTAINEERING | الموقع الرسمي</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; scroll-behavior: smooth; }
+        body { background-color: #ffffff; color: #111111; }
+        header { background-color: #000000; color: #ffffff; padding: 20px 30px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        .brand-name { font-size: 20px; font-weight: 800; letter-spacing: 2px; }
+        .nav-link { color: #ffffff; text-decoration: none; border: 1px solid #ffffff; padding: 6px 15px; border-radius: 4px; font-weight: bold; }
+        .welcome { min-height: 70vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 40px 20px; border-bottom: 1px solid #eee; }
+        .welcome h1 { font-size: 38px; margin-bottom: 15px; }
+        .welcome p { font-size: 18px; color: #555; max-width: 600px; margin-bottom: 30px; line-height: 1.6; }
+        .btn { background: #000; color: #fff; text-decoration: none; padding: 15px 35px; font-size: 17px; font-weight: bold; border-radius: 6px; }
+        .products { padding: 60px 30px; max-width: 1100px; margin: auto; }
+        .products h2 { text-align: center; font-size: 28px; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; }
+        .card { border: 1px solid #eaeaea; border-radius: 10px; overflow: hidden; text-align: center; padding-bottom: 20px; background: #fafafa; }
+        .card img { width: 100%; height: 290px; object-fit: cover; }
+        .card h3 { margin: 15px 10px 10px; font-size: 18px; }
+        .badge { background: #000; color: #fff; padding: 5px 14px; border-radius: 20px; font-size: 12px; font-weight: bold; }
+        footer { background: #000; color: #fff; text-align: center; padding: 25px; margin-top: 50px; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="brand-name">TRIPEAK MOUNTAINEERING</div>
+        <a href="#products" class="nav-link">البضائع</a>
+    </header>
+    <section class="welcome">
+        <h1>مرحباً بكم في TRIPEAK</h1>
+        <p>معدات وملابس تسلق القمم العالية المصممة لأقسى الظروف الجبلية. انطلاقتنا الرسمية نحو العالم في 2030.</p>
+        <a href="#products" class="btn">اضغط هنا لتصفح البضائع</a>
+    </section>
+    <section id="products" class="products">
+        <h2>تشكيلة الجاكيتات — Prototype 01</h2>
+        <div class="grid">
+            <div class="card"><img src="1797806953223.jpg" alt="TRIPEAK Jacket"><h3>إصدار TRIPEAK — 01</h3><span class="badge">قريباً 2030</span></div>
+            <div class="card"><img src="1797940168875.jpg" alt="TRIPEAK Jacket"><h3>إصدار TRIPEAK — 02</h3><span class="badge">قريباً 2030</span></div>
+            <div class="card"><img src="1797940220323.jpg" alt="TRIPEAK Jacket"><h3>إصدار TRIPEAK — 03</h3><span class="badge">قريباً 2030</span></div>
+            <div class="card"><img src="1797940332311.jpg" alt="TRIPEAK Jacket"><h3>إصدار TRIPEAK — 04</h3><span class="badge">قريباً 2030</span></div>
+        </div>
+    </section>
+    <footer>© 2026 TRIPEAK Mountaineering — جميع الحقوق محفوظة</footer>
+</body>
+</html>
+ 
